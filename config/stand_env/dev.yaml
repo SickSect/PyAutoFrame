@@ -1,0 +1,6 @@
+
+api:
+  main: http://localhost:8000
+
+db:
+  main: http://localhost:8000
